@@ -1,5 +1,9 @@
 # Sundew Algorithms
 
+> **Correction, 1 January 2027.** The energy savings, including "77–94%", came from a formula and were not measured. At least two benchmark datasets were synthetic, and the ECG benchmark used inputs built from the correct answers. In version 0.7.1 the `target_activation_rate` setting has no effect by default. In two new tests without that leak, Sundew did not beat a simple adaptive threshold. The available evidence does not substantiate the medical or "100+ day battery life" claims in the "humanitarian health" module, which is a demonstration only.
+>
+> The original text is kept below as a historical record.
+
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17118217.svg)](https://doi.org/10.5281/zenodo.17118217)
