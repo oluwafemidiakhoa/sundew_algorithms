@@ -1,5 +1,14 @@
 #!/usr/bin/env python3
 """
+Correction, 1 January 2027. The energy savings, including "77–94%", came from a formula
+and were not measured. At least two benchmark datasets were synthetic, and the ECG
+benchmark used inputs built from the correct answers. In version 0.7.1 the
+target_activation_rate setting has no effect by default. In two new tests without that
+leak, Sundew did not beat a simple adaptive threshold. The available evidence does not
+substantiate the medical or "100+ day battery life" claims in the "humanitarian health"
+module, which is a demonstration only.
+
+The original text is kept below as a historical record.
 🏥 HUMANITARIAN HEALTH MONITORING SYSTEM
 ========================================
 
